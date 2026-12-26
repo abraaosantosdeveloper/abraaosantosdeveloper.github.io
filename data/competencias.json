@@ -1,0 +1,9 @@
+[
+    {
+        "id":1,
+        "tecnologia":"Java",
+        "desde":2,
+        "categoriaId": 1
+        
+    }
+]
