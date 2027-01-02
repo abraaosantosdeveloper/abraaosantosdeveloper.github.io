@@ -149,6 +149,24 @@ address {
     background-color: var(--color-bg-light-hover);
 }
 
+.btn-primary:disabled {
+    opacity: .7;
+    cursor: progress;
+}
+
+.spinner {
+    width: 20px;
+    height: 20px;
+    border: var(--focus-width) solid;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: spin .8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(1turn); }
+}
+
 .btn-icon {
     display: inline-flex;
     align-items: center;

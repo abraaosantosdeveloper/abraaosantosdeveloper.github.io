@@ -458,13 +458,14 @@ class Toast {
         document.getElementById('toast-close').addEventListener('click', () => this.close())
     }
 
-    show(title, text){
+    show(title, text, type = 'informacao'){
+        this.element.querySelector('img').src = `./img/icones/${type}.svg`
         document.getElementById('toast-title').textContent = title
         document.getElementById('toast-text').textContent = text
         this.element.classList.add('open')
 
         clearTimeout(this.timer)
-        this.timer = setTimeout(() => this.close(), 5000)
+        if (type !== 'erro') this.timer = setTimeout(() => this.close(), 5000)
     }
 
     close(){
@@ -483,6 +484,8 @@ class ContactForm {
         this.form = form
         this.toast = toast
         this.fields = Object.keys(this.messages).map(id => document.getElementById(id))
+        this.button = form.querySelector('[type="submit"]')
+        this.label = this.button.innerHTML
 
         form.addEventListener('submit', event => this.send(event))
         this.fields.forEach(field => field.addEventListener('input', () => this.showError(field, false)))
@@ -499,19 +502,47 @@ class ContactForm {
         document.getElementById(`${field.id}-error`).textContent = invalid ? this.messages[field.id] : ''
     }
 
-    send(event){
+    async send(event){
         event.preventDefault()
+        if (this.button.disabled) return
+
         this.fields.forEach(field => this.showError(field, !this.isValid(field)))
 
         const invalid = this.fields.find(field => !this.isValid(field))
         if (invalid) return invalid.focus()
 
-        const [name, email, message] = this.fields.map(field => field.value.trim())
-        const subject = encodeURIComponent(`Contato pelo portfólio: ${name}`)
-        const body = encodeURIComponent(`${message}\n\n${name}\n${email}`)
+        const data = new FormData(this.form)
+        data.set('_subject', `Contato pelo portfólio: ${data.get('name').trim()}`)
+        this.setSending(true)
 
-        window.location.href = `${this.form.action}?subject=${subject}&body=${body}`
-        this.toast.show('Falta só enviar', 'A mensagem foi para o seu aplicativo de e-mail. Confira e envie por lá.')
+        try {
+            await this.post(data)
+            this.form.reset()
+            this.toast.show('Mensagem enviada', 'Obrigado pelo contato. Respondo por e-mail.', 'sucesso')
+        } catch {
+            this.toast.show('A mensagem não foi enviada', 'Seu texto continua aqui. Confira a conexão e tente de novo.', 'erro')
+        } finally {
+            this.setSending(false)
+        }
+    }
+
+    async post(data){
+        const response = await fetch(this.form.action, {
+            method: 'POST',
+            body: data,
+            headers: { Accept: 'application/json' },
+            signal: AbortSignal.timeout(15000)
+        })
+
+        if (!response.ok) throw new Error(response.status)
+    }
+
+    setSending(sending){
+        this.fields.forEach(field => field.readOnly = sending)
+        this.button.disabled = sending
+        this.button.innerHTML = sending
+            ? '<span class="spinner" aria-hidden="true"></span> Enviando...'
+            : this.label
     }
 }
 
