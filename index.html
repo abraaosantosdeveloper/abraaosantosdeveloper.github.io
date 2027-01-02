@@ -1,15 +1,354 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfólio de Abraão Santos, desenvolvedor back-end: projetos, competências e contato." />
     <title>Abraão F. Santos</title>
-    <link rel="stylesheet" href="./css/styles.css">
-    <link rel="shortcut icon" href="./public/logo.svg" type="image/x-icon">
-</head>
-<body>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="shortcut icon" href="./img/logo-dourado.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="top">
+      <header class="top-bar">
+        <a href="./index.html" class="logo-link" aria-label="Página inicial">
+          <img src="./img/logo-dourado.svg" alt="Logo Abraão Santos" class="logo" />
+        </a>
 
-    <header></header>
-    
-</body>
+        <nav class="links" aria-label="Links">
+          <ul>
+            <li>
+              <a href="https://linkedin.com/in/abraaosantosdev" target="_blank" rel="noopener" class="link-icone" aria-label="LinkedIn">
+                <span class="icone icone-linkedin" aria-hidden="true"></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/abraaosantosdeveloper" target="_blank" rel="noopener" class="link-icone" aria-label="GitHub">
+                <span class="icone icone-github" aria-hidden="true"></span>
+              </a>
+            </li>
+            <li>
+              <a href="./public/curriculo.pdf" class="btn-outline download-resume" download>
+                <span class="icone icone-baixar" aria-hidden="true"></span>
+                Currículo
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          type="button"
+          class="menu-btn"
+          id="menu-btn"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          onclick="changeMobileMenuBtn()"
+        >
+          <span class="line-1"></span>
+          <span class="line-2"></span>
+          <span class="line-3"></span>
+        </button>
+
+        <nav class="mobile-menu" id="mobile-menu" aria-label="Menu">
+          <ul>
+            <li>
+              <a href="#projetos" class="menu-link">
+                <span class="icone icone-projetos" aria-hidden="true"></span>
+                Projetos
+              </a>
+            </li>
+            <li>
+              <a href="#sobre" class="menu-link">
+                <span class="icone icone-sobre-mim" aria-hidden="true"></span>
+                Sobre mim
+              </a>
+            </li>
+            <li>
+              <a href="#contato" class="menu-link">
+                <span class="icone icone-contato" aria-hidden="true"></span>
+                Contato
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/abraaosantosdev" class="menu-link" target="_blank" rel="noopener">
+                <span class="icone icone-linkedin" aria-hidden="true"></span>
+                LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/abraaosantosdeveloper" class="menu-link" target="_blank" rel="noopener">
+                <span class="icone icone-github" aria-hidden="true"></span>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="./public/curriculo.pdf" class="btn-outline" download>
+                <span class="icone icone-baixar" aria-hidden="true"></span>
+                Currículo
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <h1>Abraão Santos</h1>
+        <p class="role">Desenvolvedor Back-end</p>
+        <p class="phrase">Ser desenvolvedor é uma viagem em que a próxima parada é a solução de um problema</p>
+        <nav class="actions" aria-label="Atalhos">
+          <a href="#projetos" class="btn-primary">
+            <span class="icone icone-projetos" aria-hidden="true"></span>
+            Ver Projetos
+          </a>
+          <a href="#contato" class="btn-outline">
+            <span class="icone icone-contato" aria-hidden="true"></span>
+            Contato
+          </a>
+        </nav>
+        <figure class="hero-code">
+          <figcaption>
+            Viagem.java
+            <span aria-hidden="true">— □ ×</span>
+          </figcaption>
+<pre><code>Problema problema = <span class="code-keyword">new</span> Problema();
+
+<span class="code-keyword">while</span> (problema.<span class="code-method">existe</span>()) {
+    problema.<span class="code-method">resolver</span>();
+}
+
+System.out.<span class="code-method">println</span>(<span class="code-string">"Próxima parada?"</span>);</code></pre>
+          <samp><span class="code-prompt">$</span> java Viagem.java<br>Próxima parada?<span class="cursor" aria-hidden="true"></span></samp>
+        </figure>
+      </section>
+    </div>
+
+    <main>
+      <section class="projects" id="projetos">
+        <header class="section-header">
+          <h2>Projetos</h2>
+          <div class="section-actions">
+            <a href="./projetos.html" class="all-projects" id="all-projects" aria-label="Ver todos os projetos" title="Ver todos os projetos" hidden>
+              <span class="all-projects-label">Ver todos</span>
+              <span class="icone icone-abrir-link" aria-hidden="true"></span>
+            </a>
+            <nav class="carousel-controls" id="carousel-controls" aria-label="Carrossel" hidden>
+              <button type="button" class="btn-icon" id="carousel-prev" aria-label="Projetos anteriores">
+                <img src="./img/icones/anterior.svg" alt="" />
+              </button>
+              <button type="button" class="btn-icon" id="carousel-next" aria-label="Próximos projetos">
+                <img src="./img/icones/proximo.svg" alt="" />
+              </button>
+            </nav>
+          </div>
+        </header>
+
+        <ul class="carousel" id="carousel" aria-live="polite"></ul>
+
+      </section>
+
+      <section class="skills" id="competencias">
+        <h2>Competências</h2>
+        <div class="skills-groups">
+          <article>
+            <h3>Linguagens</h3>
+            <ul>
+              <li>
+                <img src="./img/tecnologias/java.svg" alt="" />
+                <strong>Java</strong>
+                <span>desde 2026</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/cpp.svg" alt="" />
+                <strong>C++</strong>
+                <span>desde 2025</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/typescript.svg" alt="" />
+                <strong>TypeScript</strong>
+                <span>desde 2025</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/javascript.svg" alt="" />
+                <strong>JavaScript</strong>
+                <span>desde 2020</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/sql-generico.svg" alt="" />
+                <strong>SQL</strong>
+                <span>desde 2020</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/python.svg" alt="" />
+                <strong>Python</strong>
+                <span>desde 2019</span>
+              </li>
+            </ul>
+          </article>
+          <article>
+            <h3>Frameworks</h3>
+            <ul>
+              <li>
+                <img src="./img/tecnologias/spring-boot.svg" alt="" />
+                <strong>Spring Boot</strong>
+                <span>desde 2026</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/fastify.svg" alt="" />
+                <strong>Fastify</strong>
+                <span>desde 2026</span>
+              </li>
+            </ul>
+          </article>
+          <article>
+            <h3>Bancos de dados</h3>
+            <ul>
+              <li>
+                <img src="./img/tecnologias/mongodb.svg" alt="" />
+                <strong>MongoDB</strong>
+                <span>desde 2026</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/postgresql.svg" alt="" />
+                <strong>PostgreSQL</strong>
+                <span>desde 2024</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/mysql.svg" alt="" />
+                <strong>MySQL</strong>
+                <span>desde 2020</span>
+              </li>
+            </ul>
+          </article>
+          <article>
+            <h3>Ferramentas</h3>
+            <ul>
+              <li>
+                <img src="./img/tecnologias/testes-generico.svg" alt="" />
+                <strong>Mockito</strong>
+                <span>desde 2026</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/docker.svg" alt="" />
+                <strong>Docker</strong>
+                <span>desde 2026</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/vitest.svg" alt="" />
+                <strong>Vitest</strong>
+                <span>desde 2026</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/nodejs.svg" alt="" />
+                <strong>Node.js</strong>
+                <span>desde 2024</span>
+              </li>
+              <li>
+                <img src="./img/tecnologias/git.svg" alt="" />
+                <strong>Git/GitHub</strong>
+                <span>desde 2019</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="sobre">
+        <img src="./img/foto.webp" alt="Abraão Santos sorrindo, de camisa polo azul" class="photo" width="800" height="800" />
+        <article>
+          <h2>Sobre mim</h2>
+          <p>Iniciei minha jornada de programador em 2019. Hoje, meu foco é desenvolvimento back-end Java.</p>
+          <p>
+            Meu primeiro contato com desenvolvimento de sistemas foi no ensino médio, com um curso técnico integrado.
+            Desde então, busco ampliar meus conhecimentos em tecnologia. A princípio, tinha interesse em front-end, mas com
+            o passar do tempo, fui aprendendo mais sobre linguagens de programação, e me encontrei no desenvolvimento back-end. Gosto de construir APIs, como fiz para o CentralDesk, criar regras de negócio, 
+            modelos e rotas.
+            Busco uma oportunidade como desenvolvedor back-end Java. Mesmo tendo essa preferência, encaro
+            qualquer desafio.
+          </p>
+        </article>
+      </section>
+
+      <section class="contact" id="contato">
+        <header>
+          <h2>Contato</h2>
+          <p class="muted">Escreva sua mensagem e eu respondo por e-mail.</p>
+        </header>
+
+        <form id="contact-form" action="mailto:abraaofilipi12@gmail.com" novalidate>
+          <label for="name">Nome</label>
+          <input type="text" id="name" name="name" placeholder="Seu nome" aria-describedby="name-error" autocomplete="name" required />
+          <small id="name-error" role="alert"></small>
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="nome@exemplo.com" aria-describedby="email-error" autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" required />
+          <small id="email-error" role="alert"></small>
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" placeholder="Digite sua mensagem..." aria-describedby="message-error" minlength="10" required></textarea>
+          <small id="message-error" role="alert"></small>
+          <button type="submit" class="btn-primary">
+            <span class="icone icone-contato" aria-hidden="true"></span>
+            Enviar mensagem
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <aside class="toast" id="toast" role="status">
+      <img src="./img/icones/informacao.svg" alt="" />
+      <p>
+        <strong id="toast-title"></strong>
+        <span id="toast-text"></span>
+      </p>
+      <button type="button" class="btn-icon no-border" id="toast-close" aria-label="Fechar aviso">
+        <img src="./img/icones/fechar.svg" alt="" />
+      </button>
+    </aside>
+
+    <footer class="site-footer">
+      <section>
+        <h2>Endereço</h2>
+        <p class="footer-item">
+          <span class="icone icone-cidade" aria-hidden="true"></span>
+          Recife, PE
+        </p>
+      </section>
+
+      <section>
+        <h2>Contato</h2>
+        <address>
+          <a href="tel:+5581994418409" class="footer-item">
+            <span class="icone icone-telefone" aria-hidden="true"></span>
+            (81) 9 9441-8409
+          </a>
+          <a href="mailto:abraaofilipi12@gmail.com" class="footer-item">
+            <span class="icone icone-email" aria-hidden="true"></span>
+            abraaofilipi12@gmail.com
+          </a>
+        </address>
+      </section>
+
+      <section>
+        <h2>Redes Sociais</h2>
+        <ul class="social">
+          <li>
+            <a href="https://linkedin.com/in/abraaosantosdev" target="_blank" rel="noopener" class="link-icone" aria-label="LinkedIn">
+              <span class="icone icone-linkedin" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/abraaosantosdeveloper" target="_blank" rel="noopener" class="link-icone" aria-label="GitHub">
+              <span class="icone icone-github" aria-hidden="true"></span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <p class="footer-end">
+        <img src="./img/logo-dourado.svg" alt="" />
+        Abraão Filipi dos Santos - janeiro de 2027
+      </p>
+    </footer>
+
+    <script src="./js/script.js"></script>
+  </body>
 </html>

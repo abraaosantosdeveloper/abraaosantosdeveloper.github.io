@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Detalhes de um projeto de Abraão Santos, desenvolvedor back-end." />
+    <title>Projeto | Abraão F. Santos</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="shortcut icon" href="./img/logo-dourado.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="top-bar">
+      <a href="./index.html" class="logo-link" aria-label="Página inicial">
+        <img src="./img/logo-dourado.svg" alt="Logo Abraão Santos" class="logo" />
+      </a>
+
+      <nav class="links" aria-label="Links">
+        <ul>
+          <li>
+            <a href="https://linkedin.com/in/abraaosantosdev" target="_blank" rel="noopener" class="link-icone" aria-label="LinkedIn">
+              <span class="icone icone-linkedin" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/abraaosantosdeveloper" target="_blank" rel="noopener" class="link-icone" aria-label="GitHub">
+              <span class="icone icone-github" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="./public/curriculo.pdf" class="btn-outline download-resume" download>
+              <span class="icone icone-baixar" aria-hidden="true"></span>
+              Currículo
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-btn"
+        id="menu-btn"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        onclick="changeMobileMenuBtn()"
+      >
+        <span class="line-1"></span>
+        <span class="line-2"></span>
+        <span class="line-3"></span>
+      </button>
+
+      <nav class="mobile-menu" id="mobile-menu" aria-label="Menu">
+        <ul>
+          <li>
+            <a href="./index.html#projetos" class="menu-link">
+              <span class="icone icone-projetos" aria-hidden="true"></span>
+              Projetos
+            </a>
+          </li>
+          <li>
+            <a href="./index.html#sobre" class="menu-link">
+              <span class="icone icone-sobre-mim" aria-hidden="true"></span>
+              Sobre mim
+            </a>
+          </li>
+          <li>
+            <a href="./index.html#contato" class="menu-link">
+              <span class="icone icone-contato" aria-hidden="true"></span>
+              Contato
+            </a>
+          </li>
+          <li>
+            <a href="https://linkedin.com/in/abraaosantosdev" class="menu-link" target="_blank" rel="noopener">
+              <span class="icone icone-linkedin" aria-hidden="true"></span>
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/abraaosantosdeveloper" class="menu-link" target="_blank" rel="noopener">
+              <span class="icone icone-github" aria-hidden="true"></span>
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href="./public/curriculo.pdf" class="btn-outline" download>
+              <span class="icone icone-baixar" aria-hidden="true"></span>
+              Currículo
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-top">
+        <a href="./index.html#projetos" class="back-link" id="back-link">
+          <span class="icone icone-voltar" aria-hidden="true"></span>
+          Voltar aos projetos
+        </a>
+        <article class="project-top" id="project-top"></article>
+      </section>
+
+      <section class="project-body" id="project-body"></section>
+    </main>
+
+    <footer class="site-footer">
+      <section>
+        <h2>Endereço</h2>
+        <p class="footer-item">
+          <span class="icone icone-cidade" aria-hidden="true"></span>
+          Recife, PE
+        </p>
+      </section>
+
+      <section>
+        <h2>Contato</h2>
+        <address>
+          <a href="tel:+5581994418409" class="footer-item">
+            <span class="icone icone-telefone" aria-hidden="true"></span>
+            (81) 9 9441-8409
+          </a>
+          <a href="mailto:abraaofilipi12@gmail.com" class="footer-item">
+            <span class="icone icone-email" aria-hidden="true"></span>
+            abraaofilipi12@gmail.com
+          </a>
+        </address>
+      </section>
+
+      <section>
+        <h2>Redes Sociais</h2>
+        <ul class="social">
+          <li>
+            <a href="https://linkedin.com/in/abraaosantosdev" target="_blank" rel="noopener" class="link-icone" aria-label="LinkedIn">
+              <span class="icone icone-linkedin" aria-hidden="true"></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/abraaosantosdeveloper" target="_blank" rel="noopener" class="link-icone" aria-label="GitHub">
+              <span class="icone icone-github" aria-hidden="true"></span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <p class="footer-end">
+        <img src="./img/logo-dourado.svg" alt="" />
+        Abraão Filipi dos Santos - janeiro de 2027
+      </p>
+    </footer>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>

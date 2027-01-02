@@ -1,13 +1,36 @@
 [
     {
         "id": 1,
-        "titulo": "Título",
-        "descricao": "Descrição Curta",
-        "problema": "Qual problema o projeto resolve",
-        "competenciaIds": [1, 2],
-        "concluídoEm": "aaaa-mm-dd",
-        "miniaturaLink": "<project_img_url>",
-        "repoLink":"<github_repository_link>",
-        "projetoLink": "<demo_project_link>"
+        "titulo": "CentralDesk",
+        "descricao": "Sistema open source de chamados de suporte entre setores.",
+        "problema": "Pedidos de suporte entre setores precisam de um lugar para serem abertos, atendidos e acompanhados, com cada perfil vendo apenas o que pode.",
+        "solucao": "API REST em Java 21 e Spring Boot, com PostgreSQL e migrações versionadas com Flyway.\nAutenticação com JWT, rotação de refresh token, verificação em duas etapas e permissões por perfil. Os comentários são cifrados no banco.\nNotificações em tempo real, envio de e-mails, painel de métricas e exportação em Excel.\nMais de 700 testes automatizados, CI no GitHub Actions e imagem Docker. Há também uma versão da API em Node.js com Fastify e Prisma, publicada na Vercel.",
+        "tecnologias": [
+            "Java",
+            "Spring Boot",
+            "PostgreSQL",
+            "TypeScript",
+            "Node.js",
+            "Fastify"
+        ],
+        "concluidoEm": "2026-12-01",
+        "miniaturaLink": "https://res.cloudinary.com/dqaayvyhw/image/upload/v1798863860/Captura_de_tela_2027-01-02_012354.png",
+        "repoLink": "https://github.com/abraaosantosdeveloper/central-desk-api",
+        "projetoLink": "https://central-desk-oss.vercel.app/"
+    },
+    {
+        "id": 2,
+        "titulo": "Netto Motos",
+        "descricao": "Site e API de uma loja de veículos.",
+        "problema": "A loja precisava mostrar motos, scooters elétricas e carros, novos e usados, e receber os interessados para negociar.",
+        "solucao": "Catálogo de veículos com negociação pelo WhatsApp.\nAPI em TypeScript e Fastify em funções serverless na Vercel, com banco de dados no Railway, arquitetura escolhida para reduzir o custo de operação.",
+        "tecnologias": [
+            "TypeScript",
+            "Fastify"
+        ],
+        "concluidoEm": "2026-12-01",
+        "miniaturaLink": "https://res.cloudinary.com/dqaayvyhw/image/upload/v1798864032/Captura_de_tela_2027-01-02_012715.png",
+        "repoLink": "https://github.com/abraaosantosdeveloper/netto-motos-api",
+        "projetoLink": "https://nettomotos.com.br"
     }
 ]

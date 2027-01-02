@@ -1,4 +1,78 @@
 :root{
     --black: #000;
-    --main-yellow: #FFC31D;
+    --white: #FFFFFF;
+    --main-yellow: #E5B95C;
+    --yellow-light: #EFCB7E;
+    --main-navy: #0B132B;
+    --navy-light: #1B2747;
+    --navy-glow: #16244D;
+    --gray: #7B7898;
+    --gray-dark: #5F5C7A;
+    --gray-darker: #1A1923;
+    --gray-soft: #B4B2C4;
+    --gray-light: #E4E4EC;
+    --gray-lighter: #F3F3F7;
+    --red: #C62828;
+    --green: #1B7F4B;
+
+    --color-bg-dark: var(--main-navy);
+    --color-bg-dark-hover: var(--navy-light);
+    --color-bg-light: var(--white);
+    --color-bg-light-hover: var(--gray-lighter);
+    --color-skeleton: var(--gray-light);
+    --color-accent: var(--main-yellow);
+    --color-accent-hover: var(--yellow-light);
+    --color-text-on-dark: var(--white);
+    --color-text-on-light: var(--main-navy);
+    --color-text-on-accent: var(--main-navy);
+    --color-text-muted: var(--gray-dark);
+    --color-border: var(--gray);
+    --color-border-subtle: var(--gray-light);
+    --color-border-on-light: var(--main-navy);
+    --color-focus-on-dark: var(--main-yellow);
+    --color-focus-on-light: var(--main-navy);
+    --color-bg-footer: var(--gray-darker);
+    --color-icon-footer: var(--gray-soft);
+    --color-border-footer: var(--gray-dark);
+    --color-overlay: rgba(11, 19, 43, 0.75);
+    --color-error: var(--red);
+    --color-success: var(--green);
+    --color-info: var(--main-navy);
+
+    --font-main: 'Inter', system-ui, sans-serif;
+    --font-role: 'IBM Plex Sans', sans-serif;
+    --font-code: ui-monospace, 'Cascadia Code', 'Consolas', monospace;
+
+    --color-code-bg: #1E1F22;
+    --color-code-bar: #2B2D30;
+    --color-code-border: #393B40;
+    --color-code-shadow: rgba(0, 0, 0, 0.45);
+    --color-code-text: #BCBEC4;
+    --color-code-keyword: #CF8E6D;
+    --color-code-method: #56A8F5;
+    --color-code-string: #6AAB73;
+
+    --lines-size: 240px;
+    --line-near: rgba(255, 255, 255, 0.12);
+    --line-middle: rgba(255, 255, 255, 0.08);
+    --line-far: rgba(255, 255, 255, 0.05);
+
+    --font-size-display: 2.25rem;
+    --font-size-title: 1.5rem;
+    --font-size-subtitle: 1.125rem;
+    --font-size-body: 1rem;
+    --font-size-label: 0.875rem;
+
+    --space-4: 4px;
+    --space-8: 8px;
+    --space-12: 12px;
+    --space-16: 16px;
+    --space-24: 24px;
+    --space-32: 32px;
+    --space-48: 48px;
+    --space-64: 64px;
+
+    --border-width: 1px;
+    --focus-width: 2px;
+    --size-touch: 44px;
 }
